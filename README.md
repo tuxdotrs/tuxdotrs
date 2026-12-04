@@ -38,4 +38,4 @@ My zen? A perfectly tuned ```flake.nix```, the click of a mechanical keyboard, a
 - [haiwen/seafile](https://github.com/haiwen/seafile) (3 weeks ago) - Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views
 - [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu) (3 weeks ago) - A cross-platform, safe, pure-Rust graphics API.
 - [wmww/tawc](https://github.com/wmww/tawc) (4 weeks ago) - Run Linux programs on Android
-- [Niko1221/Strata](https://github.com/Niko1221/Strata) (1 month ago) - Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.
+- [Niko1221/Strata](https://github.com/Niko1221/Strata) (1 month ago) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
