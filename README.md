@@ -18,7 +18,7 @@ My zen? A perfectly tuned ```flake.nix```, the click of a mechanical keyboard, a
 #### 👷 What am I working on:
 
 
-- [tuxdotrs/nix-config](https://github.com/tuxdotrs/nix-config) - My entire infrastructure in a nix flake (6 days ago)
+- [tuxdotrs/nix-config](https://github.com/tuxdotrs/nix-config) - My entire infrastructure in a nix flake (1 week ago)
 - [tuxdotrs/twm](https://github.com/tuxdotrs/twm) - My wm/compositor configurations (1 week ago)
 - [tuxdotrs/tdroid](https://github.com/tuxdotrs/tdroid) - Android launcher with a Nix-on-Droid Linux system, Wayland terminal widgets and coding agents. Fork of omalauncher. (1 month ago)
 - [tuxdotrs/tshell](https://github.com/tuxdotrs/tshell) - My widgets for wayland (1 month ago)
@@ -37,5 +37,5 @@ My zen? A perfectly tuned ```flake.nix```, the click of a mechanical keyboard, a
 - [manic-systems/tack](https://github.com/manic-systems/tack) (1 week ago) - a full-featured nix pinning system
 - [haiwen/seafile](https://github.com/haiwen/seafile) (3 weeks ago) - Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views
 - [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu) (3 weeks ago) - A cross-platform, safe, pure-Rust graphics API.
-- [wmww/tawc](https://github.com/wmww/tawc) (4 weeks ago) - Run Linux programs on Android
+- [wmww/tawc](https://github.com/wmww/tawc) (1 month ago) - Run Linux programs on Android
 - [Niko1221/Strata](https://github.com/Niko1221/Strata) (1 month ago) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
