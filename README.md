@@ -34,8 +34,8 @@ My zen? A perfectly tuned ```flake.nix```, the click of a mechanical keyboard, a
 
 #### ⭐ Recent Stars
 
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) (today) - Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C &#43; hot-reload).
 - [manic-systems/tack](https://github.com/manic-systems/tack) (1 week ago) - a full-featured nix pinning system
 - [haiwen/seafile](https://github.com/haiwen/seafile) (3 weeks ago) - Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views
 - [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu) (3 weeks ago) - A cross-platform, safe, pure-Rust graphics API.
 - [wmww/tawc](https://github.com/wmww/tawc) (1 month ago) - Run Linux programs on Android
-- [Niko1221/Strata](https://github.com/Niko1221/Strata) (1 month ago) - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
