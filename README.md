@@ -34,7 +34,7 @@ My zen? A perfectly tuned ```flake.nix```, the click of a mechanical keyboard, a
 
 #### ⭐ Recent Stars
 
-- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) (1 week ago) - Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C &#43; hot-reload).
+- [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm) (2 weeks ago) - Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C &#43; hot-reload).
 - [manic-systems/tack](https://github.com/manic-systems/tack) (3 weeks ago) - a full-featured nix pinning system
 - [haiwen/seafile](https://github.com/haiwen/seafile) (1 month ago) - Beyond file syncing and sharing, a new way to organize your files with extensible file properties and flexible views
 - [gfx-rs/wgpu](https://github.com/gfx-rs/wgpu) (1 month ago) - A cross-platform, safe, pure-Rust graphics API.
